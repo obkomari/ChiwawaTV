@@ -79,7 +79,6 @@
 
   function getPostThumbnail(entry) {
     if (entry.media$thumbnail && entry.media$thumbnail.url) {
-      // Upgrade Blogger's default s72-c thumbnail to higher resolution
       return entry.media$thumbnail.url.replace(/\/s\d+(-c)?\//, '/s600/');
     }
     const content = (entry.content && entry.content.$t) || (entry.summary && entry.summary.$t) || '';
@@ -99,14 +98,22 @@
     return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
   }
 
+  function showStatus(message) {
+    const container = document.getElementById('chiwawa-posts');
+    if (container) {
+      container.innerHTML = `<p class="feed-status">${escapeHtml(message)}</p>`;
+    }
+  }
+
   window.renderChiwawaPosts = function (json) {
     const container = document.getElementById('chiwawa-posts');
-    if (!container || !json || !json.feed || !Array.isArray(json.feed.entry)) {
+    if (!container) return;
+
+    const entries = json && json.feed && Array.isArray(json.feed.entry) ? json.feed.entry : [];
+    if (entries.length === 0) {
+      showStatus('No posts found on chiwawatv yet.');
       return;
     }
-
-    const entries = json.feed.entry;
-    if (entries.length === 0) return;
 
     const cards = entries.map((entry) => {
       const title = escapeHtml(entry.title ? entry.title.$t : 'Untitled');
@@ -157,6 +164,9 @@
       `${BLOG_ORIGIN}/feeds/posts/default` +
       `?alt=json-in-script&max-results=${MAX_POSTS}&callback=renderChiwawaPosts`;
     script.async = true;
+    script.onerror = () => {
+      showStatus('Could not load posts from chiwawa-tv.blogspot.com. Please try again later.');
+    };
     document.body.appendChild(script);
   }
 
