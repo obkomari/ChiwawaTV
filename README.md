@@ -1,12 +1,13 @@
-# chiwawatv — GitHub Pages
+# Chiwawatv — GitHub Pages
 
 Static GitHub Pages version of the **Chiwawa TV**
-[<img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="24">](lists/usa.md)
-[<img src="https://hatscripts.github.io/circle-flags/flags/ca.svg" width="24">](lists/canada.md)
-[<img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="24">](lists/uk.md)
-[<img src="https://hatscripts.github.io/circle-flags/flags/ie.svg" width="24">](lists/ireland.md)
-[<img src="https://hatscripts.github.io/circle-flags/flags/au.svg" width="24">](lists/australia.md)
-[<img src="https://hatscripts.github.io/circle-flags/flags/in.svg" width="24">](lists/india.md)
+
+[<img src="https://hatscripts.github.io/circle-flags/flags/us.svg" width="24">]
+[<img src="https://hatscripts.github.io/circle-flags/flags/ca.svg" width="24">]
+[<img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" width="24">]
+[<img src="https://hatscripts.github.io/circle-flags/flags/ie.svg" width="24">]
+[<img src="https://hatscripts.github.io/circle-flags/flags/au.svg" width="24">]
+[<img src="https://hatscripts.github.io/circle-flags/flags/in.svg" width="24">]
 [<img src="https://hatscripts.github.io/circle-flags/flags/jp.svg" width="24">](lists/japan.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/cn.svg" width="24">](lists/china.md)
 [<img src="https://hatscripts.github.io/circle-flags/flags/hk.svg" width="24">](lists/hong_kong.md)
